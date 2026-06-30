@@ -1,0 +1,112 @@
+{
+  "buku": [
+    {
+      "kode": "1",
+      "judul": "Algoritma dan Struktur Data",
+      "penulis": "Budi Santoso",
+      "tahun": 2021,
+      "stok": 4,
+      "status": "Tersedia"
+    },
+    {
+      "kode": "2",
+      "judul": "Pemrograman Python",
+      "penulis": "Siti Aisyah",
+      "tahun": 2020,
+      "stok": 2,
+      "status": "Tersedia"
+    },
+    {
+      "kode": "3",
+      "judul": "Struktur Data Lanjut",
+      "penulis": "Dewi Lestari",
+      "tahun": 2022,
+      "stok": 2,
+      "status": "Tersedia"
+    },
+    {
+      "kode": "4",
+      "judul": "Pemrograman Java",
+      "penulis": "Andi Pratama",
+      "tahun": 2023,
+      "stok": 4,
+      "status": "Tersedia"
+    },
+    {
+      "kode": "5",
+      "judul": "TERNAK AYAM JANTAN ",
+      "penulis": "Renaldi",
+      "tahun": 2023,
+      "stok": 2,
+      "status": "Tersedia"
+    }
+  ],
+  "antrean_pinjam": [
+    {
+      "nama_peminjam": "adit",
+      "kode_buku": "1"
+    },
+    {
+      "nama_peminjam": "arya",
+      "kode_buku": "2"
+    },
+    {
+      "nama_peminjam": "trio",
+      "kode_buku": "4"
+    }
+  ],
+  "riwayat": [
+    "[2026-06-30 21:51:42] Sinta meminjam buku 'Pemrograman Python' (Kode:2)",
+    "[2026-06-30 21:51:42] Rudi meminjam buku 'Algoritma dan Struktur Data' (Kode:1)",
+    "[2026-06-30 21:51:42] Memuat data awal buku dan antrean peminjaman.",
+    "[2026-06-30 22:18:50] Menambahkan buku 'TERNAK AYAM JANTAN ' (Kode:6)",
+    "[2026-06-30 22:34:03] Menghapus buku Kode:3",
+    "[2026-06-30 22:38:34] Menandai buku 'TERNAK AYAM JANTAN ' sebagai favorit",
+    "[2026-06-30 22:38:55] Mengubah data buku Kode: 5"
+  ],
+  "favorit": [
+    {
+      "kode": "2",
+      "judul": "Pemrograman Python",
+      "penulis": "Siti Aisyah",
+      "tahun": 2020,
+      "stok": 2,
+      "status": "Tersedia"
+    },
+    {
+      "kode": "1",
+      "judul": "Algoritma dan Struktur Data",
+      "penulis": "Budi Santoso",
+      "tahun": 2021,
+      "stok": 4,
+      "status": "Tersedia"
+    },
+    {
+      "kode": "5",
+      "judul": "TERNAK AYAM JANTAN ",
+      "penulis": "Renaldi",
+      "tahun": 2023,
+      "stok": 2,
+      "status": "Tersedia"
+    }
+  ],
+  "rekomendasi": [
+    {
+      "kode": "1",
+      "judul": "Algoritma dan Struktur Data",
+      "penulis": "Budi Santoso",
+      "tahun": 2021,
+      "stok": 4,
+      "status": "Tersedia"
+    },
+    {
+      "kode": "5",
+      "judul": "TERNAK AYAM JANTAN ",
+      "penulis": "Renaldi",
+      "tahun": 2023,
+      "stok": 2,
+      "status": "Tersedia"
+    }
+  ],
+  "total_dipinjam": 2
+}
